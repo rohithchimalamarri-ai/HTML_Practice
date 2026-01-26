@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Marks Average Calculator</title>
+
+    <!-- CSS -->
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: aqua;
+        text-align: center;
+        margin-top: 50px;
+      }
+
+      .box {
+        background-color:blueviolet;
+        width: 300px;
+        margin: auto;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 20px black;
+      }
+
+      input {
+        width: 90%;
+        padding: 8px;
+        margin: 8px 0;
+      }
+
+      button {
+        padding: 10px 20px;
+        background-color: blue;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background-color: black;
+      }
+
+      h3 {
+        color: white;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="box">
+      <h2>Average Marks Calculator</h2>
+
+      <input type="number" id="m1" placeholder="Subject 1 Marks" />
+      <input type="number" id="m2" placeholder="Subject 2 Marks" />
+      <input type="number" id="m3" placeholder="Subject 3 Marks" />
+
+      <button onclick="calculateAvg()">Calculate Average</button>
+
+      <h3 id="result"></h3>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+      function calculateAvg() {
+        let m1 = Number(document.getElementById("m1").value);
+        let m2 = Number(document.getElementById("m2").value);
+        let m3 = Number(document.getElementById("m3").value);
+
+        let avg = (m1 + m2 + m3) / 3;
+
+        document.getElementById("result").innerHTML =
+          "Average Marks: " + avg.toFixed(2);
+      }
+    </script>
+  </body>
+</html>
